@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.fpsboost.optimization.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "MinecraftClientMixin",
+    "EntityRendererMixin",
+    "WorldRendererMixin",
+    "ChunkBuilderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

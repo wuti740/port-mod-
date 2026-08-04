@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fps-optimizer-plus",
+  "version": "${version}",
+  "name": "FPS Optimizer Plus",
+  "description": "Mod experimental que complementa Entity Culling con optimizaciones avanzadas para mejorar FPS",
+  "authors": [
+    "FPSBoost"
+  ],
+  "contact": {
+    "homepage": "https://github.com/fpsboost/fps-optimizer-plus"
+  },
+  "license": "MIT",
+  "icon": "assets/fps-optimizer-plus/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fpsboost.optimization.FPSOptimizerPlusClient"
+    ],
+    "main": [
+      "com.fpsboost.optimization.FPSOptimizerPlus"
+    ]
+  },
+  "mixins": [
+    "fps-optimizer-plus.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.4",
+    "java": ">=17"
+  },
+  "suggests": {
+    "entityculling": ">=1.6.0"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.github_releases": "https://github.com/fpsboost/fps-optimizer-plus/releases",
+        "modmenu.discord": "https://discord.gg/example"
+      }
+    }
+  }
+}
